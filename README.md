@@ -30,3 +30,7 @@ Add an entry to `app/src/main/java/com/patrik/boardgames/games/GameRegistry.kt` 
 ## Stack
 
 Kotlin, Jetpack Compose (Material 3), Android Gradle Plugin 9.5, Gradle 9.6, compileSdk/targetSdk 37, minSdk 26.
+
+## Release
+
+Signed release builds use a key kept outside the repo (see `release/PLAY-CHECKLIST.md`). `./gradlew assembleRelease bundleRelease` builds the APK for sideloading and the AAB for Google Play. Store listing, privacy policy, screenshots and the Play checklist are in `release/`.
