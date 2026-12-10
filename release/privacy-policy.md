@@ -28,4 +28,4 @@ If this policy ever changes (for example, if a future version adds a feature tha
 
 ## Contact
 
-Questions about this policy: **[your contact email]**
+Questions about this policy: open an issue at https://github.com/paprik27/one-more-round/issues

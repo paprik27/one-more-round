@@ -37,7 +37,7 @@ Friends open the APK on their phone, allow "Install unknown apps" for their brow
    - Pick **Game → Board** if you want it found next to board game apps, or App → Tools. Either is fine.
 3. **Turn on Play App Signing** (default for new apps). Upload the AAB; Google keeps the final app signing key and your key becomes the "upload key". If you ever lose the upload key, Google support can reset it.
    - Note: Play-installed copies are signed with Google's key, so friends who sideloaded the APK must uninstall it before installing from Play (their saved scores are lost once). After that, all updates come from Play.
-4. **Privacy policy URL**: Play needs a public web page. Options: make the GitHub repo public and link the file; or publish `privacy-policy.md` as a public GitHub Gist; or any free page (Google Sites). Fill in the contact email placeholder first.
+4. **Privacy policy URL**: Play needs a public web page.  Once the repo is public, the policy is at https://paprik27.github.io/one-more-round/release/privacy-policy.html (GitHub Pages).
 5. **App content** section (left menu → Policy → App content):
    - Privacy policy: paste the URL.
    - Ads: **No ads**.

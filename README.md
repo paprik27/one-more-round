@@ -2,6 +2,10 @@
 
 An Android app that bundles score counters and helpers for tabletop games into one place. Always dark, built with Kotlin and Jetpack Compose.
 
+## Download
+
+Get the latest APK from [Releases](https://github.com/paprik27/one-more-round/releases/latest) and open it on your Android phone (Android 8.0 or newer). Allow installing from unknown sources when Android asks. [Privacy policy](release/privacy-policy.md): the app collects no data.
+
 ## What's inside
 
 | Game / tool | What it does |
