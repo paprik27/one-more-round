@@ -14,7 +14,7 @@ import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.runtime.Composable
 
 /** Simple generic line-art symbols for the home screen tiles (no official game art). */
-enum class GameIcon { Pyramid, Chip, Die, Cards, Heart, Tower, Tally, Generic }
+enum class GameIcon { Pyramid, Chip, Die, Cards, Heart, Tower, Tally, Sheet, Generic }
 
 /** Draws [icon] in [color]; [hole] is the tile colour, used to cut pips and details out of filled shapes. */
 @Composable
@@ -82,6 +82,15 @@ fun GameIconGlyph(icon: GameIcon, color: Color, hole: Color, modifier: Modifier 
                     drawLine(color, p(x, 5f), p(x, 19f), strokeWidth = 2f * u, cap = StrokeCap.Round)
                 }
                 drawLine(color, p(3f, 16.5f), p(21f, 7.5f), strokeWidth = 2f * u, cap = StrokeCap.Round)
+            }
+            GameIcon.Sheet -> {
+                // A score sheet: header bar and a grid of boxes.
+                drawRoundRect(color, p(3f, 2.5f), Size(18f * u, 19f * u), CornerRadius(3f * u))
+                for (row in 0 until 3) for (col in 0 until 3) {
+                    drawRoundRect(
+                        hole, p(5.4f + col * 4.7f, 7.6f + row * 4.1f), Size(3.8f * u, 3.1f * u), CornerRadius(0.7f * u),
+                    )
+                }
             }
             GameIcon.Generic -> drawCircle(color, radius = 8f * u, center = p(12f, 12f), style = stroke)
         }

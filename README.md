@@ -14,6 +14,7 @@ Get the latest APK from [Releases](https://github.com/paprik27/one-more-round/re
 | **Poker** | One phone per player. Buy in, bet with +1/+2/+5/+10, All in, Won/Lost. The top half is turned upside down so the table can read your bet. Stack carries over between games. |
 | **Dice** | Coin, d4, d6, d8, d10, d12, d20, d100. Tap to add a die, hold to remove, Roll shows every die and the total. |
 | **Bela** | Mi/Vi score sheet with zvanja, bela, štiglja and pad, played to 501/701/1001/1501. |
+| **Jamb** | Croatian dice game, 1–6 players. Down, up, free and announce columns with all sums worked out. Use real dice, or switch on virtual dice in the Jamb settings; the easy version throws six dice and counts the best five. |
 | **Magic the Gathering** | Life counter for 2–10 players on one phone, with poison, energy, experience, radiation, commander tax and commander damage. |
 | **Lords of Waterdeep** | Track your own resources, quests, round and final scoring on your phone. |
 | **Counter** | One big number with ±1/±5/±10. |
