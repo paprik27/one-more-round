@@ -9,7 +9,7 @@ import java.io.File
  */
 object ScoreReset {
     /** Preference files that are not scores and must survive a reset. */
-    private val KEEP = setOf("settings", "dnd")
+    private val KEEP = setOf("settings", "dnd", "jamb_settings")
 
     fun resetAll(context: Context) {
         val dir = File(context.applicationInfo.dataDir, "shared_prefs")

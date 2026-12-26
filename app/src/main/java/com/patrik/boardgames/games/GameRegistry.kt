@@ -5,6 +5,7 @@ import com.patrik.boardgames.home.GameIcon
 import com.patrik.boardgames.games.bela.BelaScreen
 import com.patrik.boardgames.games.counter.CounterScreen
 import com.patrik.boardgames.games.dice.DiceScreen
+import com.patrik.boardgames.games.jamb.JambScreen
 import com.patrik.boardgames.games.mtg.MtgScreen
 import com.patrik.boardgames.games.poker.PokerScreen
 import com.patrik.boardgames.games.sevenwonders.SevenWondersScreen
@@ -50,6 +51,13 @@ object GameRegistry {
             subtitle = "Mi : Vi, zvanja, pad i štiglja",
             content = { onBack -> BelaScreen(onBack = onBack) },
             icon = GameIcon.Cards,
+        ),
+        GameEntry(
+            id = "jamb",
+            title = "Jamb",
+            subtitle = "Dolje, gore, slobodno, najava",
+            content = { onBack -> JambScreen(onBack = onBack) },
+            icon = GameIcon.Sheet,
         ),
         GameEntry(
             id = "mtg_life",
